@@ -1,5 +1,11 @@
 # @solidexpert/ngx-notifications
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-notifications?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-notifications) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-notifications) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-notifications](https://docs.solid.expert/library/ngx-notifications) · **npm:** [`@solidexpert/ngx-notifications`](https://www.npmjs.com/package/@solidexpert/ngx-notifications) · **GitHub:** [solidexpert-ltd/ngx-notifications](https://github.com/solidexpert-ltd/ngx-notifications) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 A simple library that shows toast notifications in an Angular app.
 
 Original library: [stanvanheumen/ngx-notifications](https://github.com/stanvanheumen/ngx-notifications). Copyright (c) 2018 Stan van Heumen.

@@ -1,10 +1,10 @@
 {
   "name": "@solidexpert/ngx-notifications",
   "version": "22.0.0",
-  "description": "A simple Angular notification library. Original work by Stan van Heumen (stanvanheumen/ngx-notifications). Maintained by solidexpert-ltd.",
+  "description": "Simple, lightweight toast notification service and component for Angular 22 applications.",
   "license": "MIT",
   "author": "Stan van Heumen",
-  "homepage": "https://github.com/solidexpert-ltd/ngx-notifications#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-notifications",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/solidexpert-ltd/ngx-notifications.git"
